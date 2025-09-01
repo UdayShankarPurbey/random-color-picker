@@ -1,0 +1,32 @@
+{
+  "name": "random-color-picker",
+  "version": "1.0.0",
+  "description": "A lightweight and easy-to-use utility that generates random colors for your applications. Whether you're designing dynamic themes, testing UI elements, or just want a splash of unpredictable color, this tool provides random colors in multiple formats — HEX, RGB, HSL, and more.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UdayShankarPurbey/random-color-picker.git"
+  },
+  "keywords": [
+    "random color",
+    "color picker",
+    "color generator",
+    "hex color",
+    "rgb color",
+    "color tool",
+    "color randomizer",
+    "color palette",
+    "css color",
+    "frontend utils"
+  ],
+  "author": "Uday Shankar Purbey",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/UdayShankarPurbey/random-color-picker/issues"
+  },
+  "homepage": "https://github.com/UdayShankarPurbey/random-color-picker#readme"
+}
